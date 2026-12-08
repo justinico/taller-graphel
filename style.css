@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #24282b;
+  background: #f4f4f4;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* Encabezado */
+.encabezado {
+  height: 105px;
+  background: #24282b;
+  border-bottom: 5px solid #1293d4;
+}
+
+.encabezado .contenedor {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #1293d4;
+}
+
+.menu {
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  color: #fff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.menu a.actual {
+  color: #1293d4;
+  font-weight: bold;
+}
+
+/*  Portada  */
+.portada {
+  height: 400px;
+  background:
+    linear-gradient(rgba(36, 40, 43, 0.45), rgba(36, 40, 43, 0.45)),
+    url("../images/cabecera.jpg") center / cover no-repeat;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.portada h1 {
+  margin: 0 0 16px;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.portada p {
+  margin: 0;
+  max-width: 760px;
+  font-size: 20px;
+}
