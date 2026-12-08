@@ -140,6 +140,8 @@ img {
 /*Columnas de Inicio*/
 .columnas {
   padding: 30px 0 45px;
+  background-color: #ffffff;
+  color: #24282b;
 }
 
 .columnas .contenedor {
