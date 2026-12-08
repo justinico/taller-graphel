@@ -91,3 +91,89 @@ img {
   max-width: 760px;
   font-size: 20px;
 }
+
+/*Franja del boletín*/
+.boletin {
+  padding: 25px 0;
+  background: #24282b;
+  color: #fff;
+}
+
+.boletin .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.boletin h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.boletin form {
+  display: flex;
+  gap: 6px;
+}
+
+.boletin input {
+  width: 260px;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.boletin button {
+  height: 38px;
+  padding: 0 20px;
+  border: none;
+  background: #e8491d;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/*Columnas de Inicio*/
+.columnas {
+  padding: 30px 0 45px;
+}
+
+.columnas .contenedor {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.columnas img {
+  width: 90px;
+  height: auto;
+  margin: 0 auto 20px;
+}
+
+.columnas h3 {
+  margin: 0 0 18px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.columnas p {
+  margin: 0;
+}
+
+/*Pie de página*/
+.pie {
+  padding: 32px 0;
+  background: #1293d4;
+  color: #fff;
+  font-size: 15px;
+  text-align: center;
+}
+
+.pie p {
+  margin: 0;
+}
