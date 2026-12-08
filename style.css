@@ -177,3 +177,59 @@ img {
 .pie p {
   margin: 0;
 }
+
+/*Contenido(Nosotros)*/
+.principal {
+  padding: 20px 0 30px;
+}
+
+.principal .contenedor {
+  display: flex;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.contenido { flex: 1; min-width: 0; }
+
+.lateral {
+  flex: none;
+  width: 320px;
+}
+
+.contenido h2 {
+  margin: 0 0 18px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Paneles oscuros */
+.panel {
+  background: #35424a;
+  color: #fff;
+}
+
+.panel-que-hacemos {
+  padding: 30px 15px;
+}
+
+.panel-que-hacemos h3 {
+  margin: 0 0 18px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.panel-que-hacemos p { margin: 0; }
+
+.texto-intro { margin: 0 0 15px; }
+
+.panel-destacado {
+  margin: 0 0 10px;
+  padding: 15px;
+}
+
+.panel-destacado p { margin: 0; }
+
+.imagen-nosotros {
+  width: 100%;
+  height: auto;
+}
