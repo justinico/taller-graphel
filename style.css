@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+}
+
+.contenedor {
+  width: 80%;
+  margin: 0 auto;
+}
+
+header {
+  background: #24282b;
+  color: #fff;
+  padding: 25px 0;
+  border-bottom: 4px solid #1293d4;
+}
+
+header .contenedor, .boletin .contenedor {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header span, header a.activo {
+  color: #1293d4;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.boletin {
+  background: #24282b;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.boletin input {
+  padding: 8px;
+  width: 240px;
+  border: none;
+}
+
+.boletin button {
+  padding: 8px 18px;
+  background: #e8491d;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.principal {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 30px 0;
+}
+
+.columna-izq {
+  flex: 2;
+}
+
+.columna-der {
+  flex: 1;
+}
+
+h3 {
+  margin-bottom: 15px;
+}
+
+.form-contacto {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-contacto label {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.form-contacto input, .form-contacto textarea {
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+}
+
+.form-contacto button {
+  background: #e8491d;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.tarjeta-servicio {
+  background: #e6e6e6;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+
+.tarjeta-servicio h4, .tarjeta-servicio p {
+  margin-bottom: 10px;
+}
+
+.precio {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.caja-oscura {
+  background: #35424a;
+  color: #fff;
+  padding: 25px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.mapa {
+  width: 100%;
+  height: 250px;
+  border: none;
+}
+
+footer {
+  background: #1293d4;
+  color: #fff;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 14px;
+}
