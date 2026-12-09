@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphel Web | Contacto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="contenedor">
+      <h1>Graphel <span>Web</span></h1>
+      <nav>
+        <a href="#">INICIO</a>
+        <a href="#">NOSOTROS</a>
+        <a href="#">SERVICIOS</a>
+        <a href="#" class="activo">CONTACTO</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="boletin">
+    <div class="contenedor">
+      <h2>Suscríbete a nuestro boletín</h2>
+      <form class="form-boletin">
+        <input type="email" placeholder="Ingresa tu correo electrónico">
+        <button type="submit">Suscríbete</button>
+      </form>
+    </div>
+  </section>
+
+  <main class="contenedor principal">
+    <section class="columna-izq">
+      <h3>Contacto</h3>
+      <form class="form-contacto">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" type="text" placeholder="Ingresa tu nombre">
+
+        <label for="correo">Correo electrónico</label>
+        <input id="correo" type="email" placeholder="Ingresa tu correo electrónico">
+
+        <label for="telefono">Teléfono</label>
+        <input id="telefono" type="tel" placeholder="Ingresa tu teléfono">
+
+        <label for="asunto">Asunto</label>
+        <input id="asunto" type="text" placeholder="Ingresa el asunto">
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <aside class="columna-der">
+      <div class="caja-oscura">
+        <h3>Qué hacemos</h3>
+        <p>Diseñamos y desarrollamos sitios web a la medida para pequeñas y medianas empresas del Quindío. Acompañamos cada proyecto desde la idea inicial hasta su publicación.</p>
+      </div>
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-75.69%2C4.52%2C-75.65%2C4.55&layer=mapnik"
+        class="mapa"
+        title="Mapa de ubicación en Quindío">
+      </iframe>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Graphel Web © 2026. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
