@@ -140,3 +140,10 @@ footer {
   padding: 25px 0;
   font-size: 14px;
 }
+@media (max-width: 768px) {
+    header .contenedor,
+    .boletin .contenedor,
+    .principal {
+        flex-direction: column;
+    }
+}
