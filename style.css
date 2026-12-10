@@ -27,6 +27,7 @@ img {
   height: 105px;
   background: #24282b;
   border-bottom: 5px solid #1293d4;
+  text-transform: uppercase;
 }
 
 .encabezado .contenedor {
