@@ -235,3 +235,81 @@ img {
   width: 100%;
   height: auto;
 }
+
+/* Servicios */
+.tarjeta {
+  margin-bottom: 6px;
+  padding: 30px 20px;
+  background: #e6e6e6;
+  border: 1px solid #ccc;
+}
+
+.tarjeta:last-child { margin-bottom: 0; }
+
+.tarjeta h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.tarjeta p { margin: 0 0 10px; }
+
+.tarjeta .precio {
+  margin: 0;
+  font-weight: bold;
+}
+
+/* Contacto */
+.campo { margin-bottom: 12px; }
+
+.campo label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.campo input,
+.campo textarea {
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  border: 1px solid #999;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  color: #24282b;
+}
+
+.campo textarea {
+  height: 130px;
+  resize: vertical;
+}
+
+.boton-enviar {
+  display: block;
+  width: 100%;
+  height: 40px;
+  border: none;
+  background: #e8491d;
+  color: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.mapa {
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+}
+
+/* ===== Pie de página ===== */
+.pie {
+  padding: 32px 0;
+  background: #1293d4;
+  color: #fff;
+  font-size: 15px;
+  text-align: center;
+}
+
+.pie p { margin: 0; }
